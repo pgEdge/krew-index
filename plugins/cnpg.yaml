@@ -7,7 +7,7 @@ kind: Plugin
 metadata:
   name: cnpg
 spec:
-  version: v1.30.2
+  version: v1.31.0
   homepage: https://github.com/cloudnative-pg/cloudnative-pg
   shortDescription: CloudNativePG kubectl plugin
   description: |
@@ -20,7 +20,7 @@ spec:
     - Manage certificates and credentials
     
     Source: https://github.com/cloudnative-pg/cloudnative-pg
-    Built from: v1.30.2
+    Built from: v1.31.0
     Maintained by: pgEdge
   caveats: |
     This plugin requires the CloudNativePG operator to be installed in your cluster.
@@ -31,34 +31,34 @@ spec:
       matchLabels:
         os: linux
         arch: amd64
-    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.30.2/kubectl-cnpg-linux-amd64.tar.gz
-    sha256: "745f96ff41174fd435dbb2f40f74325b990b946ed2eb3ac1a4250605e6dd504c"
+    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.31.0/kubectl-cnpg-linux-amd64.tar.gz
+    sha256: "43d96f602cb7108c615ceeb94bd94b3344a888ef3b2cbcc25b74dc7a92d12404"
     bin: kubectl-cnpg
   - selector:
       matchLabels:
         os: linux
         arch: arm64
-    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.30.2/kubectl-cnpg-linux-arm64.tar.gz
-    sha256: "5b98f6dd2ae34376bb1ea58795b930c14f04fd970267254f69d9ca2266eaa6e6"
+    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.31.0/kubectl-cnpg-linux-arm64.tar.gz
+    sha256: "318a93b0c703c13a28eb7c9d95923cbf9323a64308f214dbcb26cf1b9bf946bd"
     bin: kubectl-cnpg
   - selector:
       matchLabels:
         os: darwin
         arch: amd64
-    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.30.2/kubectl-cnpg-darwin-amd64.tar.gz
-    sha256: "c3b9569d7b791e19bb0495aa4cca83664bed6eeb4b2e66c1804896a65083588a"
+    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.31.0/kubectl-cnpg-darwin-amd64.tar.gz
+    sha256: "541dca4a7f4a97f4bbde23c62962611957976ee2aa938dd25ad8e49f615a4c90"
     bin: kubectl-cnpg
   - selector:
       matchLabels:
         os: darwin
         arch: arm64
-    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.30.2/kubectl-cnpg-darwin-arm64.tar.gz
-    sha256: "79d210debb57b0db2b54fe081712b3994a7ca8efebe5334c38a1009e8c696e52"
+    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.31.0/kubectl-cnpg-darwin-arm64.tar.gz
+    sha256: "38d43b1f808bc377ac5b0cee5c2cbe2ccb9f1ef90f90c239f2b910db1bd94991"
     bin: kubectl-cnpg
   - selector:
       matchLabels:
         os: windows
         arch: amd64
-    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.30.2/kubectl-cnpg-windows-amd64.zip
-    sha256: "47f70f5163ef17fd0e168f47472871334e61f7248db9bba37dc3531dde0bd0e6"
+    uri: https://github.com/pgEdge/pgedge-cnpg-dist/releases/download/v1.31.0/kubectl-cnpg-windows-amd64.zip
+    sha256: "883e4572a582116e8c5e5f74ac30572b54df19a47b8f1ac68fe3799cf27d0d95"
     bin: kubectl-cnpg.exe
